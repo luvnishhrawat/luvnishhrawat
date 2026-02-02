@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I’m Luvnish 👋
 
-<!--
-**luvnishhrawat/luvnishhrawat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an Analytics Engineer / BI Engineer focused on
+supply chain & operations analytics.
 
-Here are some ideas to get you started:
+I build production-grade analytics that help teams:
+- Improve fill rate
+- Monitor inventory health
+- Track sales velocity
+- Support demand-driven planning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I work on:
+- Advanced SQL for operational metrics
+- BI data modeling & metric layers
+- Scalable datasets for decision-making
+- Supply chain & ops KPIs
+
+Tech:
+SQL | Amazon QuickSight | Power BI | Snowflake |     
+Learning: Python, dbt
+
+📌 Featured projects below
